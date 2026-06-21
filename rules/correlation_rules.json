@@ -1,0 +1,35 @@
+{
+    "rules": [
+        {
+            "name": "Brute Force Attack",
+            "severity": "HIGH",
+            "conditions": [
+                "failed_login",
+                "failed_login",
+                "failed_login",
+                "failed_login",
+                "failed_login",
+                "successful_login"
+            ]
+        },
+        {
+            "name": "Privilege Escalation",
+            "severity": "CRITICAL",
+            "conditions": [
+                "successful_login",
+                "privilege_escalation"
+            ]
+        },
+        {
+            "name": "Port Scan",
+            "severity": "MEDIUM",
+            "conditions": [
+                "connection_attempt",
+                "connection_attempt",
+                "connection_attempt",
+                "connection_attempt",
+                "connection_attempt"
+            ]
+        }
+    ]
+}

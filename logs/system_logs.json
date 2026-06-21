@@ -1,0 +1,7 @@
+[
+    {
+        "timestamp": "2026-06-15 10:05:00",
+        "source_ip": "192.168.1.100",
+        "event": "privilege_escalation"
+    }
+]
